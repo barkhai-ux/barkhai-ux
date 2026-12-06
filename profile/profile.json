@@ -1,0 +1,82 @@
+{
+  "login": "barkhai-ux",
+  "name": "Arkhai Batsuuri",
+  "roles": [
+    "Full-stack developer",
+    "GIS & digital-twin builder",
+    "Next.js + TypeScript engineer",
+    "Student at AUM"
+  ],
+  "location": "Ulaanbaatar, Mongolia",
+  "college": "American University of Mongolia",
+  "college_years": "",
+  "learning": "Three.js, Unity & PostGIS",
+  "status": "building maps",
+  "orbit": ["typescript", "python", "react", "nextdotjs", "arcgis", "threedotjs", "docker", "flutter"],
+  "about": [
+    ["hey! who's this?", "Arkhai — a student at the American University of Mongolia who ships full-stack apps."],
+    ["what do you build?", "Map platforms, flight dashboards and 3D digital twins of Ulaanbaatar."],
+    ["favourite stack?", "Next.js + TypeScript on the front, Python for data, ArcGIS and Three.js for anything with a map."],
+    ["what's next?", "Learning Three.js, Unity & PostGIS so the maps get a third dimension."]
+  ],
+  "stack": [
+    {
+      "title": "LANGUAGES & CORE",
+      "color": "tangerine",
+      "items": ["typescript", "javascript", "python", "dart", "csharp", "html5", "gnubash", "postgresql", "nodedotjs", "git", "linux", "ubuntu"]
+    },
+    {
+      "title": "FRONTEND, 3D & MAPS",
+      "color": "butter",
+      "items": ["react", "nextdotjs", "tailwindcss", "threedotjs", "shadcnui", "radixui", "flutter", "unity", "arcgis", "leaflet", "zod", "reacthookform"]
+    },
+    {
+      "title": "DATA, CLOUD & TOOLING",
+      "color": "sage",
+      "items": ["prisma", "supabase", "convex", "neon", "docker", "vercel", "github", "jupyter", "pandas", "numpy", "streamlit", "claude"]
+    }
+  ],
+  "projects": [
+    {
+      "repo": "miat_dashboard",
+      "description": "Live flight-tracking dashboard for Mongolian air traffic: the MIAT fleet worldwide, aircraft over Mongolia and UBN departure boards.",
+      "language": "TypeScript",
+      "tech": ["nextdotjs", "react", "arcgis", "typescript"]
+    },
+    {
+      "repo": "3d-model",
+      "description": "CAD Master Builder: turn a short prompt into an engineering-grade 3D model, render it in the browser and export glTF/GLB.",
+      "language": "TypeScript",
+      "tech": ["nextdotjs", "threedotjs", "claude", "react"]
+    },
+    {
+      "repo": "task-manager",
+      "description": "GTK4 + libadwaita task manager for Linux with categories, priorities, due dates and a dashboard view.",
+      "language": "Python",
+      "tech": ["python", "gtk", "linux"]
+    },
+    {
+      "repo": "moodle-bot",
+      "description": "Moodle LMS bot that watches assignments and grades, pings Discord on changes and answers slash commands.",
+      "language": "Python",
+      "tech": ["python", "discord", "docker"]
+    }
+  ],
+  "competitive": [
+    {"platform": "LeetCode", "slug": "leetcode", "handle": "barkhai-ux", "solved": 120, "goal": 300, "detail": "Contest rating 1,480", "url": "https://leetcode.com/u/TODO", "sample": true},
+    {"platform": "CodeChef", "slug": "codechef", "handle": "barkhai", "solved": 64, "goal": 200, "detail": "2 star · rating 1,420", "url": "https://www.codechef.com/users/TODO", "sample": true},
+    {"platform": "GeeksforGeeks", "slug": "geeksforgeeks", "handle": "barkhai", "solved": 85, "goal": 250, "detail": "Coding score 210", "url": "https://www.geeksforgeeks.org/user/TODO", "sample": true},
+    {"platform": "HackerRank", "slug": "hackerrank", "handle": "barkhai", "solved": 40, "goal": 100, "detail": "5 star in Python", "url": "https://www.hackerrank.com/profile/TODO", "sample": true}
+  ],
+  "links": [
+    {"label": "Email", "slug": "gmail", "url": "mailto:TODO@example.com"},
+    {"label": "LinkedIn", "slug": "linkedin", "url": "https://www.linkedin.com/in/TODO"},
+    {"label": "LeetCode", "slug": "leetcode", "url": "https://leetcode.com/u/TODO"},
+    {"label": "CodeChef", "slug": "codechef", "url": "https://www.codechef.com/users/TODO"},
+    {"label": "GfG", "slug": "geeksforgeeks", "url": "https://www.geeksforgeeks.org/user/TODO"},
+    {"label": "HackerRank", "slug": "hackerrank", "url": "https://www.hackerrank.com/profile/TODO"},
+    {"label": "GitHub", "slug": "github", "url": "https://github.com/barkhai-ux"}
+  ],
+  "footer": "Thanks for stopping by — let's build something that scales.",
+  "ignore_languages": []
+}
